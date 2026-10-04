@@ -6,3 +6,4 @@ ingest.sentry.io
 segment.io
 cdn.segment.com				
 de.scalable.capital
+images.kika.de
