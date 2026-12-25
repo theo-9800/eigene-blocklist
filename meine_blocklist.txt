@@ -105,3 +105,9 @@ imasdk.googleapis.com
 dai.google.com
 ssl.p.jwpcdn.com
 logs.netflix.com
+occ-0-7479-2774.1.nflxso.net
+alb.reddit.com
+nrdp.logs.netflix.com
+logs.netflix.com
+nrdp.push.prod.netflix.com
+stg.leopardmoss.com
