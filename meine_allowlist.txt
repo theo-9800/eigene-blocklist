@@ -7,3 +7,11 @@ segment.io
 cdn.segment.com				
 de.scalable.capital
 images.kika.de
+redirector.googlevideo.com
+_minecraft._tcp.mnx.flashhub.net
+lamssettings-pa.googleapis.com
+s.youtube.com
+mnx.flashhub.net
+www.phaetus.com
+accounts.google.com
+youtubei.googleapis.com
